@@ -32,7 +32,9 @@ npx skills add Bitplanet-L1/skillsbay --list
 
 ### Development
 
-*Coming soon — [contribute yours!](CONTRIBUTING.md)*
+| Skill | Description |
+|-------|-------------|
+| [routerbase-model-gateway](./skills/routerbase-model-gateway/) | Integrate and route AI model requests through [routerbase](https://routerbase.com/) with OpenAI-compatible clients. |
 
 ### Productivity
 
